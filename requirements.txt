@@ -1,0 +1,7 @@
+azure-functions
+scikit-learn
+pandas
+numpy
+joblib
+azure-cosmos
+azure-servicebus
